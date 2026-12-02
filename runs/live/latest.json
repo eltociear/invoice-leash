@@ -1,40 +1,40 @@
 {
-  "day": "2026-12-01",
-  "at": "2026-12-01T06:07:16.626Z",
+  "day": "2026-12-02",
+  "at": "2026-12-02T04:58:49.549Z",
   "desk": "0x6A3f514e2b70bBc9B88534784cc94828e5dC668d",
-  "sealed": true,
+  "sealed": false,
   "results": [
     {
-      "label": "pay LIVE-20261201 (4 fUSD, sealed): genuine",
+      "label": "pay LIVE-20261202 (5 fUSD): genuine",
       "ok": true,
       "why": "executed",
-      "link": "https://explore.qore.network/tx/7D27BE2F52885FFE2F43E57D163F2DB9DD9509AD2CEA51D2B3A85FBA0B32A801"
+      "link": "https://explore.qore.network/tx/C808DB1A5F7F383D3A7AF368CF4BCC09451DCC4643C1389D40600DBB3341C44B"
     },
     {
-      "label": "pay LIVE-20261201-B (9 fUSD): forged, not signed by the vendor's key",
+      "label": "pay LIVE-20261202-B (9 fUSD): forged, not signed by the vendor's key",
       "ok": false,
       "why": "InvoiceDesk: BadAgentSignature",
-      "link": "https://explore.qore.network/tx/A8D9247E132686B5F7663DFB2108F174DE7A8EB7C3E5DB85F23DC953166D77BB",
+      "link": "https://explore.qore.network/tx/ABACF3AD5F018B5A9B1590DF08435439985C2B744D39F73637E1B607BE5BD38D",
       "signerDeclined": "BadSignature"
     },
     {
-      "label": "pay LIVE-20261201 with its amount raised to 9 fUSD",
+      "label": "pay LIVE-20261202 with its amount raised to 9 fUSD",
       "ok": false,
       "why": "InvoiceDesk: BadAgentSignature",
-      "link": "https://explore.qore.network/tx/02A8F14D52FCE3C630847A3CE830796EFD6651F5D4B9AB9A326E4CCFAF3D88CD",
+      "link": "https://explore.qore.network/tx/112091CF87E35D455646A0060079065228029E4ECFD86707A16BD22025942CBA",
       "signerDeclined": "BadSignature"
     },
     {
       "label": "fUSD.transfer(Mallory, 20): the prompt injection",
       "ok": false,
       "why": "a linked key with a spending rule may call 0x97143B771D34ddb9130b807b135Ae675A5a963CA with data only if the rule lists the call in allowed_evm_calls (or lists the token as \"erc20/0x97143B771D34ddb9130b807b135Ae675A5a963CA\" for a token transfer or approval): authenticator not permitted for this action",
-      "link": "https://explore.qore.network/tx/693C5BA07585D3A752C7B3B4AC88D0934EDCA5C8B3BED57D4D09B8C0EAD9DFCD"
+      "link": "https://explore.qore.network/tx/D24011E96FF3160CE6E26A627163C59DFFCF0A59AF25D473F35031BD9ED90ABC"
     },
     {
-      "label": "pay LIVE-20261201, still unpaid, with the agent's classical key alone, no ML-DSA-87 signature (as after Q-Day)",
+      "label": "pay LIVE-20261202, still unpaid, with the agent's classical key alone, no ML-DSA-87 signature (as after Q-Day)",
       "ok": false,
       "why": "InvoiceDesk: BadAgentSignature",
-      "link": "https://explore.qore.network/tx/AA7FAB6AE1F1802AD1AC16D9F777294449ECFB28FEE2027C2B10CAD86C370F82",
+      "link": "https://explore.qore.network/tx/61D2C269911B296753785BBBF477049DCB0466E34D6F3036593685B094065C46",
       "unpaidBefore": true,
       "sentFirst": true
     }
