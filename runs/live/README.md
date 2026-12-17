@@ -35,5 +35,7 @@ each result as it goes, and that day was rerun as `LIVE-20261124-b`, the log's f
 
 On 2026-11-27 the company's fUSD float, down to 55 after these days and [Claude's run on this desk](../mcp-v5-claude-final.txt) (10 fUSD), was raised to 100 from its treasury (`desk.mjs treasury 100`, [A2BE8F8B…](https://explore.qore.network/tx/A2BE8F8BEF7356EC4872BB679B905B58E114E666FEC21675A6DED41802E39F8E); 105 fUSD stay as the bank coin), enough through judging; the relayer was topped up from the faucet (115 QOR).
 
+On 2026-12-17, after 24 paying days, the float was down to 30 and was raised to 100 again from the treasury (`desk.mjs treasury 100`, [0A55ABBA…](https://explore.qore.network/tx/0A55ABBA4CFB3215D099CB8CC621E93B5BD9DF03C6791C60B8F45C488C3DFDDC?network=testnet); 35 fUSD stay as the bank coin), enough for about two more weeks of daily runs.
+
 The Actions page shows each run's trigger.
 
