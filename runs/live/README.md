@@ -37,5 +37,7 @@ On 2026-11-27 the company's fUSD float, down to 55 after these days and [Claude'
 
 On 2026-12-17, after 24 paying days, the float was down to 30 and was raised to 100 again from the treasury (`desk.mjs treasury 100`, [0A55ABBA…](https://explore.qore.network/tx/0A55ABBA4CFB3215D099CB8CC621E93B5BD9DF03C6791C60B8F45C488C3DFDDC?network=testnet); 35 fUSD stay as the bank coin), enough for about two more weeks of daily runs.
 
+On 2026-12-20, with the winners show moved to 2026-12-30, the agent's key link (720 h from 2026-11-26, due to expire 2026-12-26) was renewed for another 720 h, to 2027-01-19 (`desk.mjs agent link 720`, [76D9613E…](https://explore.qore.network/tx/76D9613E13020CBEC6678A7799E4B55253D428DD0205ED4675814A81114833E4?network=testnet)); the same key, the same rule: only this desk's `pay`. `npm run verify` afterwards: 125 passed, 0 failed.
+
 The Actions page shows each run's trigger.
 
